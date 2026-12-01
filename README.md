@@ -19,7 +19,7 @@ Tools
    
    -Git, Git Bash, and GitHub (version control)
    
-   -Project Goal
+Project Goal
 
 The goal is to understand the sales performance of the stores in Massachusetts and Connecticut and provide recommendations
 for where marketing should focus its attention in the next quarter.
