@@ -10,17 +10,21 @@ The purpose of this full analysis is to answer the questions listed below.
 Sales Territories
    -Massachusetts
    -Connecticut
+
 Tools
 
    -Python (pandas, matplotlib)
+   
    -Jupyter Notebook
+   
    -Git, Git Bash, and GitHub (version control)
+   
    -Project Goal
 
 The goal is to understand the sales performance of the stores in Massachusetts and Connecticut and provide recommendations
 for where marketing should focus its attention in the next quarter.
 
-#Questions
+Questions
 
 This full analysis of Massachusetts and Connecticut will answer the following questions:
 
