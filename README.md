@@ -9,6 +9,7 @@ The purpose of this full analysis is to answer the questions listed below.
 
 **Sales Territories**
    -Massachusetts
+   
    -Connecticut
 
 **Tools**
