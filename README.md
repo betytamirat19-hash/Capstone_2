@@ -31,7 +31,7 @@ The goal is to compare sales performance in Massachusetts and Connecticut and re
 * `customer_list.csv`: rewards members
 
 ## Video Demo
-ADD YOUR VIDEO LINK HERE
+https://drive.google.com/drive/u/0/my-drive
 
 ## Project Presentation
 I will present my project, explain my analysis process, share my findings, and provide recommendations based on the sales data.
